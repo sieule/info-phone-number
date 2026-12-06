@@ -2,32 +2,60 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Thông tin cơ bản về số điện thoại</title>
     <link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container">
-    <h1>Thông tin cơ bản về số điện thoại</h1>
-    <div class="form-group">
-      <label for="phone-number">Nhập số điện thoại:</label>
-      <input type="text" id="phone-number" placeholder="Nhập số tại đây">
-      <button id="check">Kiểm tra</button>
+    <a href="/" class="home-btn" title="Home">
+        <span aria-hidden="true">🏠</span>
+        <span data-i18n="button_home">Về trang chủ</span>
+    </a>
+
+    <div class="lang-selector">
+        <label for="langSelect" data-i18n="lang_label">Ngôn ngữ</label>
+        <select id="langSelect">
+            <option value="vi">Tiếng Việt</option>
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+        </select>
     </div>
-    <div class="form-group">
-      <label for="type">Loại:</label>
-      <input type="text" id="type" readonly>
-    </div>
-    <div class="form-group">
-      <label for="details">Nhà mạng ban đầu/ Tỉnh quản lý:</label>
-      <input type="text" id="details" readonly>
-    </div>
-    <div class="link-group">
-      <a href="https://vntelecom.vnta.gov.vn:10246/vnta/search" target="_blank">Kiểm tra thông tin chi tiết</a>
-    </div>
-  </div>
-  <script src="script.js"></script>
+
+    <main class="container">
+        <h1 data-i18n="heading">Thông tin cơ bản về số điện thoại</h1>
+
+        <div class="form-group">
+            <label for="phone-number" data-i18n="label_phone">Nhập số điện thoại:</label>
+            <div class="search-row">
+                <input type="text" id="phone-number"
+                       data-i18n-placeholder="placeholder_phone"
+                       placeholder="Nhập số tại đây"
+                       inputmode="tel" autocomplete="off" spellcheck="false">
+                <button id="check" class="btn btn-primary"
+                        data-i18n="button_check">Kiểm tra</button>
+            </div>
+        </div>
+
+        <div class="result-panel">
+            <div class="form-group">
+                <label for="type" data-i18n="label_type">Loại:</label>
+                <input type="text" id="type" class="result-input" readonly>
+            </div>
+            <div class="form-group">
+                <label for="details" data-i18n="label_details">Nhà mạng ban đầu/ Tỉnh quản lý:</label>
+                <input type="text" id="details" class="result-input" readonly>
+            </div>
+        </div>
+
+        <div class="link-group">
+            <a href="https://vntelecom.vnta.gov.vn:10246/vnta/search"
+               target="_blank" rel="noopener"
+               data-i18n="link_check_detail">Kiểm tra thông tin chi tiết</a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
