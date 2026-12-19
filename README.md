@@ -4,7 +4,7 @@ A simple, interactive web tool that provides basic information about Vietnamese 
 
 ## 🚀 Live Demo
 
-Check out the live demo: [https://sieu.io.vn/github/info-phone-number](https://sieu.io.vn/github/info-phone-number)
+Check out the live demo: [https://sieu.io.vn/github/info-phone-number/](https://sieu.io.vn/github/info-phone-number/)
 
 ## ✨ Features
 
